@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite *)",
+      "Read(//tmp/**)",
+      "Bash(find /c/Users/Администратор/Downloads /c/Users/Администратор/Desktop /c/Users/Администратор/Pictures -maxdepth 2 -type f \\\\\\( -iname \"*.jpg\" -o -iname \"*.jpeg\" -o -iname \"*.png\" -o -iname \"*.webp\" \\\\\\) -newermt \"2026-06-01\" 2>/dev/null | head -50)",
+      "Read(//c/Users/Администратор/Downloads/**)",
+      "Bash(cp \"/c/Users/Администратор/Downloads/Grid.png\" public/images/space.png)",
+      "Bash(cp \"/c/Users/Администратор/Downloads/Image Wrapper.png\" public/images/solar.png)",
+      "Bash(cp \"/c/Users/Администратор/Downloads/Image.png\" public/images/about.png)",
+      "Bash(cp \"/c/Users/Администратор/Downloads/26aa8a0769f259439f569e13aa0c67949ffe7920.jpg\" public/images/hero.jpg)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"hero.jpg HTTP %{http_code}\\\\n\" http://localhost:5173/images/hero.jpg)",
+      "Bash(curl -s -o /dev/null -w \"dev server: HTTP %{http_code}\\\\n\" http://localhost:5173/)"
+    ]
+  }
+}
